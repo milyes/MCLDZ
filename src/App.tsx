@@ -12,6 +12,7 @@ import { LogoStudioView } from './components/LogoStudioView';
 import { SmsCreditsModal } from './components/SmsCreditsModal';
 import { LicenseView } from './components/LicenseView';
 import { ManualView } from './components/ManualView';
+import { ProductSiteView } from './components/ProductSiteView';
 import { SettingsView } from './components/SettingsView';
 import { StudioEditorView } from './components/StudioEditorView';
 import { SubscriptionRedeemModal } from './components/SubscriptionRedeemModal';
@@ -597,6 +598,14 @@ export default function App() {
         <LicenseView
           license={netsecureLicense}
           onActivateLicense={handleActivateLicense}
+        />
+      )}
+
+      {activeSection === 'product-site' && (
+        <ProductSiteView
+          settings={realSettings}
+          license={netsecureLicense}
+          onExportBin={(html) => handleExportBin(html)}
         />
       )}
 

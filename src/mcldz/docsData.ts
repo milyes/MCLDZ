@@ -1,5 +1,6 @@
 import { buildAi23nExecHtml } from './generator';
 import { buildManualVun27Markdown } from './manualVun27';
+import { buildProductWebsiteHtml } from './productLanding';
 
 export interface DocSectionItem {
   id: string;
@@ -193,6 +194,14 @@ Atelier modulaire de génération de projets commerciaux algériens (**mcldz**),
 
 ## v1.0.0
 - Architecture initiale \`mcldz\` : CLI, analyseur lexical, générateur SVG et export JSON.`,
+  },
+  {
+    id: 'product-index-html',
+    title: 'product/index.html',
+    downloadName: 'index.html',
+    kind: 'html',
+    subtitle: 'Site Web Produit Technique de Haut Niveau (HTML5 autonome)',
+    content: buildProductWebsiteHtml(),
   },
   {
     id: 'index-html',
