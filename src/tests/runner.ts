@@ -6,6 +6,7 @@ import { generatorSuite } from './suiteGenerator';
 import { licenseSuite } from './suiteLicense';
 import { loggerSuite } from './suiteLogger';
 import { logoSuite } from './suiteLogo';
+import { manualSuite } from './suiteManual';
 import { securitySuite } from './suiteSecurity';
 import { settingsSuite } from './suiteSettings';
 import { subscriptionSmsSuite } from './suiteSubscriptionSms';
@@ -29,6 +30,7 @@ export const ALL_TEST_SUITES: TestSuiteDefinition[] = [
   errorHandlerSuite,
   settingsSuite,
   licenseSuite,
+  manualSuite,
 ];
 
 export function runSuite(suite: TestSuiteDefinition): TestSuiteResult {

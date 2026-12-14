@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import {
+  BookOpen,
   Code2,
   CreditCard,
   Database,
@@ -36,6 +37,7 @@ export type NavSection =
   | 'tests'
   | 'settings'
   | 'license'
+  | 'manual'
   | 'docs';
 
 interface LayoutShellProps {
@@ -70,6 +72,7 @@ const NAV_ITEMS: Array<{
   { id: 'tests', label: 'Suite de Tests', icon: FlaskConical },
   { id: 'settings', label: 'Paramètres Réels', icon: Sliders },
   { id: 'license', label: 'Licence NETSECUREPRO', icon: ShieldCheck },
+  { id: 'manual', label: 'Manuel Utilisateur vun27', icon: BookOpen },
   { id: 'docs', label: 'Architecture & Docs', icon: FileCode2 },
 ];
 
@@ -86,6 +89,7 @@ const SECTION_LABELS: Record<NavSection, string> = {
   tests: 'Suite de Tests Automatisés',
   settings: 'Paramètres Réels MCL_MILYES — Forge Studio DZ',
   license: 'Licence NETSECUREPRO IA · Innovation AI23N',
+  manual: "Manuel d'Utilisateur — Forge Studio DZ — vun27",
   docs: 'Architecture & Documentation',
 };
 

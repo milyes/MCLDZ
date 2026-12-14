@@ -1,4 +1,5 @@
 import { buildAi23nExecHtml } from './generator';
+import { buildManualVun27Markdown } from './manualVun27';
 
 export interface DocSectionItem {
   id: string;
@@ -53,6 +54,14 @@ export const STANDALONE_INDEX_HTML = buildAi23nExecHtml({
 });
 
 export const DOCS_SECTIONS: DocSectionItem[] = [
+  {
+    id: 'manuel-vun27',
+    title: 'MANUEL-VUN27.md',
+    downloadName: 'MANUEL-UTILISATEUR-FORGE-STUDIO-DZ-Vun27.md',
+    kind: 'markdown',
+    subtitle: 'Manuel Utilisateur vun27 PUBLIC · Signature ZOUBIROU-IA-2025',
+    content: buildManualVun27Markdown(),
+  },
   {
     id: 'readme',
     title: 'README.MD',
