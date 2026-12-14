@@ -1,0 +1,89 @@
+{
+  "core": {
+    "productName": "MCL_MILYES Forge",
+    "version": "2.3.0",
+    "certification": "MCLDZ-2026-DZ",
+    "runtimeTag": "AI23N-v2.3",
+    "currency": "DZD",
+    "defaultPort": 3000
+  },
+  "forge": {
+    "defaultBrandName": "Fatora Cloud",
+    "defaultPrompt": "SaaS de facturation algérienne (NIF, NIS, RC, timbre fiscal) avec export comptable et tableau de bord trésorerie.",
+    "defaultWilaya": "Alger",
+    "defaultLogoShape": "hex-forge",
+    "defaultIncludeCib": true,
+    "preferredEngine": "auto",
+    "autoPersistAiBuilds": true,
+    "promptEndpointEnabled": true,
+    "footerSignature": "Généré avec MCL_MILYES"
+  },
+  "payments": {
+    "minAmountDzd": 100,
+    "maxAmountDzd": 2000000,
+    "smsMaxAmountDzd": 25000,
+    "smsFeeRatePercent": 2,
+    "luhnStrict": true,
+    "cibPrefixes": [
+      "6280",
+      "4021",
+      "4539",
+      "5412"
+    ],
+    "edahabiaPrefixes": [
+      "628058",
+      "628011",
+      "6036"
+    ],
+    "shortCodes": {
+      "Mobilis": "6600",
+      "Djezzy": "7700",
+      "Ooredoo": "5500"
+    }
+  },
+  "subscriptionSms": {
+    "subscriberName": "Équipe Forge Studio DZ",
+    "subscriberEmail": "contact@mcl-milyes.dz",
+    "smsSenderId": "MCL_MILYES",
+    "smsCostPerLead": 1,
+    "autoNotifyOnLead": true
+  },
+  "categories": {
+    "E-Commerce": {
+      "label": "E-Commerce & Retail",
+      "accentHex": "#E95420",
+      "surfaceHex": "#1E293B",
+      "defaultPriceDzd": 4500,
+      "ctaText": "Commander avec CIB / Edahabia"
+    },
+    "Services": {
+      "label": "Services & Proximité",
+      "accentHex": "#0284C7",
+      "surfaceHex": "#0F172A",
+      "defaultPriceDzd": 3200,
+      "ctaText": "Réserver une prestation"
+    },
+    "Tech & SaaS": {
+      "label": "Tech, IA & SaaS",
+      "accentHex": "#7C3AED",
+      "surfaceHex": "#18181B",
+      "defaultPriceDzd": 8900,
+      "ctaText": "Activer l’abonnement"
+    },
+    "Restauration": {
+      "label": "Restauration & FoodTech",
+      "accentHex": "#D97706",
+      "surfaceHex": "#1C1917",
+      "defaultPriceDzd": 1850,
+      "ctaText": "Commander le menu"
+    },
+    "Éducation": {
+      "label": "Éducation & Formation",
+      "accentHex": "#16A34A",
+      "surfaceHex": "#0F172A",
+      "defaultPriceDzd": 6500,
+      "ctaText": "S’inscrire à la formation"
+    }
+  },
+  "updatedAt": "2026-12-14T15:27:25.816Z"
+}

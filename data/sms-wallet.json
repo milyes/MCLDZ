@@ -1,0 +1,32 @@
+{
+  "balance": 78,
+  "totalPurchased": 100,
+  "totalSent": 22,
+  "autoNotifyNewLeads": true,
+  "purchases": [
+    {
+      "id": "smsp-init-01",
+      "packId": "sms-100",
+      "packName": "Pack Démarrage",
+      "creditsAdded": 100,
+      "amountDzd": 1200,
+      "paymentMethod": "CIB",
+      "buyerName": "Équipe Forge Studio DZ",
+      "purchasedAt": "2026-12-12T15:09:53.053Z"
+    }
+  ],
+  "dispatches": [
+    {
+      "id": "smsd-init-01",
+      "leadId": "lead-demo-1",
+      "recipientName": "Yacine Benali",
+      "phone": "+213 554 12 88 90",
+      "operator": "Ooredoo",
+      "wilaya": "Alger",
+      "message": "Bonjour Yacine Benali, votre commande Fatora Cloud (7 900 DZD) est confirmée.",
+      "creditsUsed": 1,
+      "status": "Envoyé",
+      "sentAt": "2026-12-14T09:09:53.053Z"
+    }
+  ]
+}

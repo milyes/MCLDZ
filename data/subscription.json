@@ -1,0 +1,22 @@
+{
+  "subscriberName": "Équipe Forge Studio DZ",
+  "subscriberEmail": "contact@mcl-milyes.dz",
+  "planId": "mensuel-30",
+  "planName": "Forge Studio Mensuel",
+  "status": "Actif",
+  "startedAt": "2026-12-02T15:09:53.053Z",
+  "expiresAt": "2027-01-01T15:09:53.053Z",
+  "redemptions": [
+    {
+      "id": "rdm-init-01",
+      "codeMasked": "4490 **** **** 1920",
+      "kind": "Carte Recharge",
+      "planName": "Forge Studio Mensuel",
+      "daysAdded": 30,
+      "valueDzd": 2500,
+      "bonusSmsCredits": 25,
+      "subscriberName": "Équipe Forge Studio DZ",
+      "redeemedAt": "2026-12-02T15:09:53.053Z"
+    }
+  ]
+}

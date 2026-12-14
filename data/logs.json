@@ -1,0 +1,44 @@
+[
+  {
+    "id": "log-1797262052004-h5ci",
+    "timestamp": "2026-12-14T15:27:32.004Z",
+    "module": "security",
+    "level": "OK",
+    "message": "Licence NETSECUREPRO IA Innovation AI23N activée (AI23N-ENTERPRISE-58W · NSP-AI23N-2026-87132C)"
+  },
+  {
+    "id": "log-1797262045816-so7o",
+    "timestamp": "2026-12-14T15:27:25.816Z",
+    "module": "generator",
+    "level": "OK",
+    "message": "Paramètres réels MCL_MILYES mis à jour (MCLDZ-2026-DZ)"
+  },
+  {
+    "id": "log-1797261891478-gzmh",
+    "timestamp": "2026-12-14T15:24:51.478Z",
+    "module": "forge",
+    "level": "OK",
+    "message": "Déploiement batch réel : 4 site(s) écrits dans data&#x2F;builds&#x2F;"
+  },
+  {
+    "id": "log-1797260993052-94i5",
+    "timestamp": "2026-12-14T15:09:53.052Z",
+    "module": "forge",
+    "level": "OK",
+    "message": "Noyau MCL_MILYES initialisé (Mode Réel persistant)"
+  },
+  {
+    "id": "log-1797260993052-u8zl",
+    "timestamp": "2026-12-14T15:09:53.052Z",
+    "module": "cib",
+    "level": "OK",
+    "message": "Passerelle CIB &#x2F; Edahabia prête (contrôle Luhn actif)"
+  },
+  {
+    "id": "log-1797260993052-39gx",
+    "timestamp": "2026-12-14T15:09:53.052Z",
+    "module": "security",
+    "level": "INFO",
+    "message": "Filtres XSS et validation téléphonique +213 chargés"
+  }
+]
